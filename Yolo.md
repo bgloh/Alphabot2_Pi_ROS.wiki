@@ -1,5 +1,6 @@
 
 ### Yolo related paper & blogs
+* [6 Different Types of Object Detection Algorithms in Nutshell](https://machinelearningknowledge.ai/different-types-of-object-detection-algorithms/)
 * [Introduction to YOLOv5 Object Detection with Tutorial](https://machinelearningknowledge.ai/introduction-to-yolov5-object-detection-with-tutorial/)
 * [How many images do you need for object detection?](https://changsin.medium.com/how-many-images-do-you-need-for-object-detection-d33185629843)
 * [The practical guide for Object Detection with YOLOv5 algorithm](https://towardsdatascience.com/the-practical-guide-for-object-detection-with-yolov5-algorithm-74c04aac4843)
