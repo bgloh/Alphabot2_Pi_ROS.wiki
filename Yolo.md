@@ -5,6 +5,7 @@
 * [The Ultimate Guide to Image Annotation: Tutorial, Tools, Datasets](https://www.v7labs.com/blog/image-annotation-guide)
 * [Running YOLOv5 Machine Learning Detection on a Raspberry Pi 4](https://jordan-johnston271.medium.com/tutorial-running-yolov5-machine-learning-detection-on-a-raspberry-pi-4-3938add0f719)
 * [How to Train YOLOv5 On a Custom Dataset](https://blog.roboflow.com/how-to-train-yolov5-on-a-custom-dataset/?ref=ultralytics)
+* [YOLOv5 Custom Object Detection in Colab](https://machinelearningknowledge.ai/tutorial-yolov5-custom-object-detection-in-colab/)
 
 
 ### Yolo lane detection
