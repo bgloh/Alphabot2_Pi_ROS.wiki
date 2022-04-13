@@ -1,5 +1,6 @@
 
 ### Yolo related paper & blogs
+* [Introduction to YOLOv5 Object Detection with Tutorial](https://machinelearningknowledge.ai/introduction-to-yolov5-object-detection-with-tutorial/)
 * [How many images do you need for object detection?](https://changsin.medium.com/how-many-images-do-you-need-for-object-detection-d33185629843)
 * [The practical guide for Object Detection with YOLOv5 algorithm](https://towardsdatascience.com/the-practical-guide-for-object-detection-with-yolov5-algorithm-74c04aac4843)
 * [The Ultimate Guide to Image Annotation: Tutorial, Tools, Datasets](https://www.v7labs.com/blog/image-annotation-guide)
